@@ -2,6 +2,15 @@
 
 A good bug report starts with a small function, its rule, a single command and the JSON field that surprised you. Please use synthetic inputs. Remove local paths, private specifications, source snapshots and credentials from reports.
 
+Read the [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md). For questions, see [support](SUPPORT.md).
+
+## Ask your agent
+
+> Prepare a patch for this issue in a separate branch. Show a failing example first, keep the requirement fixed, and report the checks you ran, the assumptions and any missing tools. Let me review the patch before sharing.
+
+<details>
+<summary>Test commands for agents and maintainers</summary>
+
 ## Fast checks
 
 From the repository root with [uv](https://docs.astral.sh/uv/) installed, run the same checks as [GitHub Actions](.github/workflows/checks.yml).
@@ -28,6 +37,8 @@ Language-specific tests need their local toolchains. The [Docker build](Dockerfi
 ```
 
 Building downloads base images and dependencies. The qualification container runs without network access and uses temporary writable storage. It collects two runs, checks controls and runs the regression suite. Look under `dist/qualification.*/` for the result or diagnostics. Keep these records local.
+
+</details>
 
 ## Changes to a checker or adapter
 

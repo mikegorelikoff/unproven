@@ -7,6 +7,9 @@ name = "unproven"
 version = "0.1.0"
 description = "Executable contracts for coding agents"
 requires-python = ">=3.13"
+authors = [{ name = "Mihail Gorelikov" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 dependencies = [
   "tree-sitter==0.27.0",
   "tree-sitter-c==0.24.2",
@@ -36,4 +39,4 @@ contracts = "contracts.cli:main"
 packages = ["src/contracts"]
 
 [tool.hatch.build.targets.sdist]
-only-include = ["src/contracts", "examples", "tests", "integration", "skills", "scripts", "README.md", "docs", "uv.lock", "AGENTS.md", "Dockerfile.qualification", "Dockerfile.qualification.dockerignore", "compose.qualification.yaml"]
+only-include = ["src/contracts", "examples", "tests", "integration", "skills", "scripts", "README.md", "LICENSE", "NOTICE", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md", "SUPPORT.md", "docs", "uv.lock", "AGENTS.md", "Dockerfile.qualification", "Dockerfile.qualification.dockerignore", "compose.qualification.yaml"]

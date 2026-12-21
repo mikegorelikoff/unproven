@@ -10,9 +10,9 @@ Keep the workflow that owns your specification. Unproven accepts a local UTF-8 d
 
 In this checkout, [AGENTS.md](../AGENTS.md) points to the skill. The `.agents/skills` and `.claude/skills` directories link to the same folder. If your client does not discover it, give the agent the path to [SKILL.md](../skills/unproven/SKILL.md).
 
-For another project, set up this checkout once using `uv sync --locked --python 3.13`. Give the agent the absolute path to the skill and put this checkout's `.venv/bin` first on its PATH. Run the bridge from the project you want to check. No specific planning framework is required.
+For another project, use the [installation prompt](../README.md#install-in-your-project). The [agent runbook](install.md) keeps the tool environment separate. Run the bridge from the project you want to check. No specific planning framework is required.
 
-## Try the handoff yourself
+## Technical reference for agents
 
 This shell example uses the [calendar fixture](../examples/sdd/calendar). A real agent owns these steps. Run it from the Unproven repository root in a POSIX shell.
 
