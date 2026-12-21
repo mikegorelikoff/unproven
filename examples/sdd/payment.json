@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "spec": "src/contracts/specs/story-payment.md",
+  "checks": [
+    {
+      "id": "PAY-1",
+      "quote": "PAY-1. When Accept returns paid, derive the returned amount from the return expression under the reported path assumptions.",
+      "goal": "payment.accept/v1/returned",
+      "source": "examples/payment/payment.go",
+      "method": "code"
+    }
+  ]
+}

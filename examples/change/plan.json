@@ -1,0 +1,32 @@
+{
+  "operation": "reserve/v2",
+  "revision": 2,
+  "languages": [
+    "python"
+  ],
+  "runs": 2,
+  "protocol": 1,
+  "method": "bounded-samples",
+  "assumptions": [
+    "trusted local adapters",
+    "sequential synchronous calls"
+  ],
+  "obligations": [
+    "reserve/v2/initial",
+    "reserve/v2/other",
+    "reserve/v2/REQ-1",
+    "reserve/v2/REQ-3",
+    "reserve/v2/INV-1",
+    "reserve/v2/REQ-2"
+  ],
+  "coverage": {
+    "traces": [
+      "A4,A1",
+      "A4,A4",
+      "A1,A1",
+      "A1,A2"
+    ]
+  },
+  "require_manual": true,
+  "require_code": false
+}

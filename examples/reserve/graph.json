@@ -1,0 +1,889 @@
+{
+  "revision": 1,
+  "transitions": [
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        0
+      ],
+      "available": 2,
+      "emitted": [
+        "A"
+      ]
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": [
+        "A"
+      ]
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        0,
+        0
+      ],
+      "available": 3,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        0,
+        1
+      ],
+      "available": 2,
+      "emitted": [
+        "B"
+      ]
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": [
+        "B"
+      ]
+    },
+    {
+      "before": [
+        0,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        0,
+        0
+      ],
+      "available": 3,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        0
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        0
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        0
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": [
+        "B"
+      ]
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": [
+        "B"
+      ]
+    },
+    {
+      "before": [
+        1,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        1,
+        0
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": [
+        "B"
+      ]
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        0
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        2,
+        0
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": [
+        "A"
+      ]
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": [
+        "A"
+      ]
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        0,
+        1
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        0,
+        1
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        0,
+        1
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        0,
+        1
+      ],
+      "available": 2,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "REQ-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": [
+        "A"
+      ]
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-3",
+      "reply": "insufficient",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        0,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        0,
+        2
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        1
+      ],
+      "available": 1,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        1,
+        2
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        1,
+        2
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 1
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 2
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "A",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 1
+      },
+      "rule": "INV-1",
+      "reply": "reserved",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 2
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    },
+    {
+      "before": [
+        2,
+        1
+      ],
+      "action": {
+        "key": "B",
+        "units": 4
+      },
+      "rule": "REQ-2",
+      "reply": "conflict",
+      "after": [
+        2,
+        1
+      ],
+      "available": 0,
+      "emitted": []
+    }
+  ]
+}

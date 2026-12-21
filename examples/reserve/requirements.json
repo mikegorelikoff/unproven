@@ -1,0 +1,34 @@
+{
+  "operation": "reserve/v1",
+  "story": "src/contracts/specs/story-intent.md",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "revision": 1,
+      "owner": "Reservation team",
+      "text": "If a new key requests available units, reserve them, decrement stock and append one event for that key. Preserve the other key.",
+      "clause": "REQ-1"
+    },
+    {
+      "id": "REQ-3",
+      "revision": 1,
+      "owner": "Reservation team",
+      "text": "If stock is insufficient for a new key, reject the request without consuming the key or changing the stock, reservations or events.",
+      "clause": "REQ-3"
+    },
+    {
+      "id": "INV-1",
+      "revision": 1,
+      "owner": "Reservation team",
+      "text": "A retry with the accepted quantity returns reserved without another debit or event, even when remaining stock is lower.",
+      "clause": "INV-1"
+    },
+    {
+      "id": "REQ-2",
+      "revision": 1,
+      "owner": "Reservation team",
+      "text": "A different quantity for a reserved key returns conflict without altering stock, reservations or events.",
+      "clause": "REQ-2"
+    }
+  ]
+}

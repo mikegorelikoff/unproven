@@ -1,0 +1,5 @@
+#!/bin/sh
+# Reserve builds replace HOME per call. Keep Go's background telemetry away
+# from directories that must be removed immediately after the compiler exits.
+export TEST_TELEMETRY_DIR=/opt/contracts-go/telemetry
+exec /usr/bin/go "$@"

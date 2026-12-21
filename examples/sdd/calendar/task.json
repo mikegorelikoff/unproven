@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "spec": "story.md",
+  "checks": [
+    {
+      "id": "CAL-7",
+      "quote": "The deadline is the input day plus seven. Check integer days from -10000 to 10000 inclusive.",
+      "source": "calendar_days.py",
+      "goal": "deadline/v1/seven_days",
+      "method": "code"
+    }
+  ]
+}

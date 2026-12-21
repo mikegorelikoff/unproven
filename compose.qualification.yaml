@@ -1,0 +1,16 @@
+services:
+  qualify:
+    build:
+      context: .
+      dockerfile: Dockerfile.qualification
+    network_mode: none
+    read_only: true
+    init: true
+    # .NET needs a writable home from passwd, even with DOTNET_CLI_HOME set.
+    # Debian's www-data has /var/www as its home. Keep it private and ephemeral.
+    user: "33:33"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:rw,exec,nosuid,nodev,size=2g,mode=1777
+      - /var/www:rw,noexec,nosuid,nodev,size=16m,mode=0700,uid=33,gid=33

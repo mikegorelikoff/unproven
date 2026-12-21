@@ -1,0 +1,28 @@
+name: Unexpected check result
+description: Show a small case where the evidence disagrees with the rule.
+title: "[Check] "
+body:
+  - type: markdown
+    attributes:
+      value: Use a synthetic example. Remove personal data, secrets, private source and machine paths.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should the implementation do?
+      description: Include the rule and any assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal source and command
+      description: Mention the language, runtime, operating system and Unproven revision.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did the checker report?
+      description: Share the exit code and the relevant JSON fields. Keep baseline files private.
+    validations:
+      required: true

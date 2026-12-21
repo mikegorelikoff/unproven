@@ -1,0 +1,27 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+umask 077
+export COMPOSE_DISABLE_ENV_FILE=1
+mkdir -p dist
+out=$(mktemp -d dist/qualification.XXXXXXXX)
+# A concurrent checkout on this engine must not replace the image we just built.
+project="contracts-qualification-$(printf '%s' "${out##*.}" | tr '[:upper:]' '[:lower:]')"
+compose_qualification() {
+    docker compose -p "$project" -f compose.qualification.yaml "$@"
+}
+failure() {
+    status=$1
+    printf 'stage=%s exit=%s\n' "$2" "$status" >>"$out/diagnostics.log"
+    if test -f "$out/result.tmp"; then mv "$out/result.tmp" "$out/incomplete.log"; fi
+    tail -n 12 "$out/diagnostics.log" >&2
+    printf 'Qualification incomplete · %s/diagnostics.log\n' "$out" >&2
+    exit "$status"
+}
+compose_qualification config --quiet 2>"$out/diagnostics.log" || failure "$?" config
+docker info --format '{{.ServerVersion}}' >/dev/null 2>>"$out/diagnostics.log" || failure "$?" info
+compose_qualification build qualify >>"$out/diagnostics.log" 2>&1 || failure "$?" build
+compose_qualification run --rm --no-deps --pull never -T qualify >"$out/result.tmp" 2>>"$out/diagnostics.log" || failure "$?" run
+test -s "$out/result.tmp" || failure 1 empty-report
+mv "$out/result.tmp" "$out/result.json"
+printf '%s/result.json\n' "$out"

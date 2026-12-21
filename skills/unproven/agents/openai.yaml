@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unproven"
+  short_description: "Check code against a spec and report counterexamples"
+  default_prompt: "Use $unproven to implement this requirement, check the original rules, and report the evidence and gaps."

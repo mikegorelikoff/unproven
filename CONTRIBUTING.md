@@ -1,0 +1,43 @@
+# Contributing to Unproven
+
+A good bug report starts with a small function, its rule, a single command and the JSON field that surprised you. Please use synthetic inputs. Remove local paths, private specifications, source snapshots and credentials from reports.
+
+## Fast checks
+
+From the repository root with [uv](https://docs.astral.sh/uv/) installed, run the same checks as [GitHub Actions](.github/workflows/checks.yml).
+
+```sh
+uv sync --locked --python 3.13
+uv run --locked python scripts/demo.py
+uv run --locked python -m unittest discover -s integration -v
+(cd examples/sdd/calendar && ../../../.venv/bin/python -m unittest discover -s tests -v)
+```
+
+The demo uses a temporary copy. Integration tests exercise the JSON handoff, including changed rules, unsupported paths and explicit permission for sample execution.
+
+## Full regression
+
+```sh
+uv run --python 3.13 python -m unittest discover -s tests -v
+```
+
+Language-specific tests need their local toolchains. The [Docker build](Dockerfile.qualification) lists the runtimes and native libraries. To exercise all ten reservation adapters in a separate environment with Docker Compose, run the following from the root.
+
+```sh
+./scripts/qualify-docker
+```
+
+Building downloads base images and dependencies. The qualification container runs without network access and uses temporary writable storage. It collects two runs, checks controls and runs the regression suite. Look under `dist/qualification.*/` for the result or diagnostics. Keep these records local.
+
+## Changes to a checker or adapter
+
+1. State the supported syntax, types, paths and effects. List what must remain unknown.
+2. Exercise a correct implementation and change its body while keeping the comments fixed. Keep the failing input as a regression.
+3. Weaken a rule under its existing ID. Make sure a check against the original baseline reports the change.
+4. Exercise an unsupported path and a missing observation. Preserve the difference between unobserved behavior and an observed absence of effects.
+
+The [acceptance fixture](examples/acceptance/plan.json) pins its inputs and [verifier revision](src/contracts/accept_plan.py). When changing a pinned component, review the change independently and explain any updated fingerprint in the pull request.
+
+## Pull requests
+
+Link the affected requirement, summarize what the check establishes and include the commands you ran. Call out any toolchain you could not run. Use only the bundled local gateway for payment tests.

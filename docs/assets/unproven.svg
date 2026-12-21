@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="304" viewBox="0 0 1280 304" role="img" aria-labelledby="name description">
+  <title id="name">Unproven</title>
+  <desc id="description">Executable contracts for coding agents. A path forks into a failing six-day result and a corrected seven-day result.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#0b101e"/><stop offset="1" stop-color="#151b33"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#3b49b0" stop-opacity=".36"/><stop offset="1" stop-color="#3b49b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#99f8ff"/><stop offset="1" stop-color="#5cf9b7"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#a2aeff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="304" rx="20" fill="url(#sky)"/>
+  <ellipse cx="1040" cy="140" rx="550" ry="260" fill="url(#aura)"/>
+  <rect x="650" y="4" width="612" height="296" fill="url(#grid)"/>
+  <g fill="none" stroke="#8594ed" stroke-opacity=".22" stroke-width="1.5">
+    <path d="M708 0 Q791 151 855 151 H1026 C1096 151 1096 26 1188 26 H1280"/>
+    <path d="M734 304 Q791 151 855 151 H1026 C1096 151 1096 276 1188 276 H1280"/>
+    <path d="M786 0 Q845 120 945 120 H1180 Q1246 120 1280 72"/>
+    <path d="M780 304 Q845 182 945 182 H1180 Q1246 182 1280 230"/>
+    <path d="M850 0 Q898 44 965 44 H1050 Q1110 44 1164 0M850 304 Q898 258 965 258 H1050 Q1110 258 1164 304"/>
+    <path d="M1110 82 H1180 Q1249 82 1280 40M1110 220 H1180 Q1249 220 1280 262"/>
+  </g>
+  <g fill="none" stroke-width="4">
+    <path d="M686 151 H804" stroke="#a2aeff" stroke-dasharray="4 8"/>
+    <path d="M804 151 C886 151 869 82 952 82 H1102" stroke="#67f9c4"/>
+    <path d="M804 151 C886 151 869 220 952 220 H1102" stroke="#ff898b"/>
+    <circle cx="804" cy="151" r="10" stroke="#bfc6ff" fill="#151b33"/>
+    <circle cx="1110" cy="82" r="24" stroke="#67f9c4" fill="#113339"/>
+    <circle cx="1110" cy="220" r="24" stroke="#ff898b" fill="#372137"/>
+    <path d="m1099 82 8 8 15-17" stroke="#67f9c4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m1102 212 16 16m0-16-16 16" stroke="#ff898b" stroke-linecap="round"/>
+  </g>
+  <g font-family="Menlo,Consolas,monospace" font-size="24" font-weight="600" text-anchor="middle">
+    <rect x="928" y="59" width="128" height="46" rx="12" fill="#17243c" stroke="#367066"/>
+    <text x="992" y="90" fill="#80ffcb">day + 7</text>
+    <rect x="928" y="197" width="128" height="46" rx="12" fill="#24203c" stroke="#86476a"/>
+    <text x="992" y="228" fill="#ffa4a6">day + 6</text>
+  </g>
+  <g transform="translate(68 85)">
+    <path d="M5 8 V46 A32 32 0 0 0 69 46 V33" stroke="url(#tint)" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <circle cx="69" cy="7" r="8.7" fill="#7cfaca"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="167" y="161" fill="#f3f6ff" font-weight="700" font-size="96" letter-spacing="-4">Unproven</text>
+    <text x="64" y="227" fill="#c4cfec" font-size="31" letter-spacing=".1">Executable contracts for coding agents</text>
+  </g>
+</svg>

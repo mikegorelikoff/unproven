@@ -1,0 +1,32 @@
+FROM node:22-bookworm-slim AS node
+FROM mcr.microsoft.com/dotnet/sdk:8.0-bookworm-slim AS dotnet
+FROM python:3.13-slim-trixie
+
+# Use a recent glibc for the locked Linux arm64 wheels.
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+        build-essential ca-certificates default-jdk-headless golang-go libgssapi-krb5-2 \
+        libicu-dev libjson-c-dev libssl-dev php-cli pkg-config ruby zlib1g \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=dotnet /usr/share/dotnet /usr/share/dotnet
+COPY --chmod=0555 scripts/qualification-tools/go /usr/local/bin/go
+COPY --chmod=0444 scripts/qualification-tools/mode /opt/contracts-go/telemetry/mode
+RUN ln -s /usr/share/dotnet/dotnet /usr/local/bin/dotnet \
+    && python -m pip install --no-cache-dir uv==0.11.28
+
+WORKDIR /work
+COPY pyproject.toml uv.lock README.md ./
+COPY src/contracts/ src/contracts/
+ENV UV_PYTHON_DOWNLOADS=never PYTHONDONTWRITEBYTECODE=1 \
+    PATH="/work/.venv/bin:${PATH}" DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 \
+    DOTNET_GENERATE_ASPNET_CERTIFICATE=false
+RUN uv sync --locked --no-dev --no-editable --no-cache --python /usr/local/bin/python3.13
+COPY examples/ examples/
+COPY tests/ tests/
+ENV HOME=/tmp DOTNET_CLI_HOME=/tmp/dotnet GOCACHE=/tmp/go-cache GOPROXY=off
+USER 10001:10001
+RUN contracts --help >/dev/null && node --experimental-strip-types -e 'void 0' \
+    && ruby --version && php --version && java --version && javac -version \
+    && dotnet --version && go version && test "$(go env GOTELEMETRY)" = off \
+    && cc --version && c++ --version && pkg-config --modversion json-c
+ENTRYPOINT ["/work/.venv/bin/python", "-u", "tests/qualify_docker.py"]

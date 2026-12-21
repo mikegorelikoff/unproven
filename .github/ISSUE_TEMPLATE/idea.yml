@@ -1,0 +1,16 @@
+name: New use case
+description: Suggest a language fragment, observer or workflow integration.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want an agent to check?
+      description: Include a small, synthetic example of the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Where should the checker stop?
+      description: Describe an unsupported path or a missing observation that should give an unknown result.

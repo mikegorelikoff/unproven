@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "spec": "examples/sdd/story.md",
+  "checks": [
+    {
+      "id": "AC-1",
+      "quote": "Repeating an accepted request with the same key and quantity keeps the stock unchanged and creates no additional event.",
+      "method": "samples",
+      "source": "examples/reserve/reserve.py",
+      "goal": "reserve/v1/INV-1"
+    }
+  ]
+}

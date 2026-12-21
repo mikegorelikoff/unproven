@@ -1,0 +1,72 @@
+{
+  "operation": "reserve/v1",
+  "languages": [
+    "python",
+    "typescript"
+  ],
+  "runs": 2,
+  "protocol": 1,
+  "method": "bounded-samples",
+  "assumptions": [
+    "trusted local adapters",
+    "sequential synchronous calls"
+  ],
+  "obligations": [
+    "reserve/v1/initial",
+    "reserve/v1/other",
+    "reserve/v1/REQ-1",
+    "reserve/v1/REQ-3",
+    "reserve/v1/INV-1",
+    "reserve/v1/REQ-2"
+  ],
+  "coverage": {
+    "traces": 258,
+    "calls": 726,
+    "corpus": "1387971a6813ac76b1bd0f8d7706a132b39cbecbffde12b2bf7963abf6051078",
+    "profile": "eee95723161cd9c8666f5afe2b8fe89ea13ff81c0f3aacca141e0e2f2a6e9583"
+  },
+  "controls": {
+    "duplicate-event": {
+      "id": "reserve/v1/INV-1",
+      "cause": "duplicate-event",
+      "steps": [
+        {
+          "key": "A",
+          "units": 1
+        },
+        {
+          "key": "A",
+          "units": 1
+        }
+      ],
+      "step": 2
+    },
+    "ignore-conflict": {
+      "id": "reserve/v1/REQ-2",
+      "cause": "ignore-conflict",
+      "steps": [
+        {
+          "key": "A",
+          "units": 1
+        },
+        {
+          "key": "A",
+          "units": 2
+        }
+      ],
+      "step": 2
+    }
+  },
+  "baseline": {
+    "reserve.py": "45cccb56ebf9e29da990c4c1ce19af5f998bfd9883dbd7575d505cab10bd0b74",
+    "reserve.ts": "250bf425fa10006e729083205f2a23847cd828d348655a20f8c273094e52afee",
+    "requirements.json": "bf58d5ead604bf4334af7426fa56995471f8bfdd456bb89d7fd19b1e2bd3711d"
+  },
+  "verifier": "2891a2febd6877246b9c0b61029dca618d4e9ea4c5f0f14190a4ab9d9627a5b6",
+  "limits": {
+    "seconds": 90,
+    "bytes": 4194304
+  },
+  "require_manual": false,
+  "require_code": false
+}

@@ -1,0 +1,34 @@
+{
+  "protocol": "local-pairs/v1",
+  "task": "reserve/change-shortage",
+  "model": "scripted/v1",
+  "series": "control",
+  "pairs": 20,
+  "tools": [],
+  "permissions": [
+    "structured-edit"
+  ],
+  "limits": {
+    "turns": 1,
+    "tool_calls": 0,
+    "seconds": 5,
+    "session_units": 10,
+    "series_units": 400,
+    "paid_calls": 0
+  },
+  "threshold_pp": 5,
+  "interval": "paired-bootstrap-percentile-95",
+  "hidden": [
+    "rule-change",
+    "retry",
+    "overlap",
+    "cancel"
+  ],
+  "method": "bounded-samples",
+  "costs": {
+    "preparation": 2,
+    "execution": 4,
+    "review": 3,
+    "maintenance": 1
+  }
+}

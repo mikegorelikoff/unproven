@@ -1,0 +1,11 @@
+{
+  "operations": [
+    "reserve"
+  ],
+  "links": {
+    "REQ-1": "REQ-1",
+    "REQ-3": "REQ-3",
+    "INV-1": "INV-1",
+    "REQ-2": "REQ-2"
+  }
+}
