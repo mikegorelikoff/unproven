@@ -24,33 +24,44 @@
         <h1>Did the code<br>keep its <em>promise?</em></h1>
         <p>Give your coding agent a requirement. Get a failing example, a fix and a check against the original rule.</p>
         <a class="button" href="?install" data-install>Install with your agent <span aria-hidden="true">↗</span></a>
-        <a class="discover" href="#example">See how it works <span aria-hidden="true">↓</span></a>
+        <a class="discover" href="#example">Watch the demo <span aria-hidden="true">↓</span></a>
       </div>
       <figure><img src="light.webp" width="1254" height="1254" fetchpriority="high" alt="An engraved lighthouse on a rocky coast against a vermilion sun."></figure>
     </section>
-    <section class="wrap example" id="example">
-      <div>
-        <p class="label">Field note 01 &nbsp; / &nbsp; The deadline</p>
-        <h2>One day <em>short.</em></h2>
-        <p class="explain">The spec says a customer gets exactly seven days to respond. Start at day zero. What happens if the code only gives them six?</p>
-        <a class="underline" href="https://github.com/mikegorelikoff/unproven/tree/main/examples/sdd/calendar">Read the example <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="trace">
-        <div class="switch" role="group" aria-label="Choose a step in the example">
-          <button type="button" data-step="0" aria-pressed="true">1. Find</button>
-          <button type="button" data-step="1" aria-pressed="false">2. Fix</button>
-          <button type="button" data-step="2" aria-pressed="false">3. Review</button>
+    <section class="wrap example" id="example" aria-labelledby="example-title">
+      <div class="request">
+        <p class="label">Interactive demo &nbsp; / &nbsp; 20 seconds</p>
+        <h2 id="example-title">One day <em>short.</em></h2>
+        <blockquote>“Give customers exactly seven days to respond. Find the bug, fix it and show me the check.”</blockquote>
+        <div class="player">
+          <button type="button" class="button" id="play" aria-controls="simulation">Play demo</button>
+          <a class="underline" href="https://github.com/mikegorelikoff/unproven/tree/main/examples/sdd/calendar">View source ↗</a>
         </div>
-        <div aria-live="polite" aria-atomic="true">
-          <pre><code><span class="comment"># @contract deadline/v1
-# @requires first_day: day &gt;= -10000
-# @requires last_day: day &lt;= 10000
+      </div>
+      <div class="trace" id="simulation" data-stage="0">
+        <div class="switch" role="group" aria-label="Choose a step in the example">
+          <button type="button" data-step="0" aria-pressed="true">1. Rule</button>
+          <button type="button" data-step="1" aria-pressed="false">2. Bug</button>
+          <button type="button" data-step="2" aria-pressed="false">3. Fix</button>
+          <button type="button" data-step="3" aria-pressed="false">4. Review</button>
+        </div>
+        <div class="progress" aria-hidden="true"><div></div></div>
+        <div class="code-example">
+          <pre aria-label="Python example with input bounds omitted for display"><code><span class="comment"># @contract deadline/v1
 # @ensures seven_days: result <b id="rule">==</b> day + 7</span>
 def deadline(day):
     return day + <b id="days">6</b></code></pre>
-          <div class="result"><strong id="verdict">repair</strong><p id="reason">Day 0 returns 6. The customer loses a day.</p></div>
+          <div class="scale" aria-hidden="true">
+            <div class="rail"></div>
+            <div class="marker"></div>
+            <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+          </div>
         </div>
-        <small>Recorded example from the <a href="https://github.com/mikegorelikoff/unproven/blob/main/scripts/demo.py">local demo</a>.</small>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <strong id="verdict">Rule saved</strong>
+          <p id="reason">The agent records “exactly seven days” before editing the code. A request on day 0 is due on day 7.</p>
+        </div>
+        <small>Replay of the <a href="https://github.com/mikegorelikoff/unproven/blob/main/scripts/demo.py">local example</a> · Integer days −10,000 to 10,000.</small>
       </div>
     </section>
     <section class="wrap guide" id="guide">
