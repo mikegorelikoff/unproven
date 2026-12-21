@@ -1,0 +1,23 @@
+site/index.html
+  s_433c1dc893e3fe::t_b4403c8d1ec6ea 27,31-39,41,43-46,48-50,54-62,64
+site/page.js
+  s_433c1dc893e3fe::t_bfec24d33b0e27 63-66,68-125,127-130,133-168
+site/style.css
+  s_433c1dc893e3fe::t_c1e3ea8a7743a4 26,49,104-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aea8eb265c777f4c021c57466475e9e06354bae7",
+  "prompts": {},
+  "sessions": {
+    "s_433c1dc893e3fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29423-321c-7b03-8371-f534bf069793",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mihail Gorelikov <215685653+mikegorelikoff@users.noreply.github.com>"
+    }
+  }
+}
