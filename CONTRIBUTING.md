@@ -49,6 +49,12 @@ Building downloads base images and dependencies. The qualification container run
 
 The [acceptance fixture](examples/acceptance/plan.json) pins its inputs and [verifier revision](src/contracts/accept_plan.py). When changing a pinned component, review the change independently and explain any updated fingerprint in the pull request.
 
+## Website
+
+The static site lives in [site/](site/). Its installation prompt should match the one in the README. Check both the home page and the direct `?install` link on desktop and mobile. Verify copying, keyboard dismissal and the manual copy fallback.
+
+The maintainer publishes the contents of `site/` to the root of `gh-pages` with Git subtree. Keep publication separate from work on a pull request.
+
 ## Pull requests
 
 Link the affected requirement, summarize what the check establishes and include the commands you ran. Call out any toolchain you could not run. Use only the bundled local gateway for payment tests.

@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://mikegorelikoff.github.io/unproven/"><strong>Website</strong></a> ·
   <a href="#install-in-your-project"><strong>Install in your project</strong></a> ·
   <a href="https://github.com/mikegorelikoff/unproven/wiki">Wiki</a> ·
   <a href="https://github.com/mikegorelikoff/unproven/wiki/Agent-prompts">Agent prompts</a> ·
@@ -26,7 +27,7 @@ Unproven is a local CLI and a portable [agent skill](skills/unproven/SKILL.md). 
 
 ## Install in your project
 
-Open **your existing project** in Codex, Claude Code or another coding agent with file and terminal access. Paste this prompt. The agent handles the installation and the test run.
+Open **your existing project** in Codex, Claude Code or another coding agent with file and terminal access. [Copy the installation prompt](https://mikegorelikoff.github.io/unproven/?install) or paste the text below. The agent handles the installation and the test run.
 
 ```text
 Install Unproven in this project from https://github.com/mikegorelikoff/unproven.

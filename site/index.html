@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unproven — Executable contracts for coding agents</title>
+  <meta name="description" content="Give your coding agent a requirement. See a failing example, a fix and a check against the original rule. Local checks for ten languages.">
+  <meta name="theme-color" content="#f8f5eb">
+  <meta property="og:title" content="Unproven — Did the code keep its promise?">
+  <meta property="og:description" content="Ask your coding agent for evidence. Start with one prompt in your own project.">
+  <meta property="og:image" content="https://mikegorelikoff.github.io/unproven/light.webp">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="mark.svg" height="31" width="31" alt="">Unproven</a>
+    <nav aria-label="Main"><a href="https://github.com/mikegorelikoff/unproven/wiki">Field guide <span aria-hidden="true">↗</span></a><a href="https://github.com/mikegorelikoff/unproven">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="wrap cover">
+      <div class="intro">
+        <h1>Did the code<br>keep its <em>promise?</em></h1>
+        <p>Give your coding agent a requirement. Get a failing example, a fix and a check against the original rule.</p>
+        <a class="button" href="?install" data-install>Install with your agent <span aria-hidden="true">↗</span></a>
+        <a class="discover" href="#example">See how it works <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure><img src="light.webp" width="1254" height="1254" fetchpriority="high" alt="An engraved lighthouse on a rocky coast against a vermilion sun."></figure>
+    </section>
+    <section class="wrap example" id="example">
+      <div>
+        <p class="label">Field note 01 &nbsp; / &nbsp; The deadline</p>
+        <h2>One day <em>short.</em></h2>
+        <p class="explain">The spec says a customer gets exactly seven days to respond. Start at day zero. What happens if the code only gives them six?</p>
+        <a class="underline" href="https://github.com/mikegorelikoff/unproven/tree/main/examples/sdd/calendar">Read the example <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="trace">
+        <div class="switch" role="group" aria-label="Choose a step in the example">
+          <button type="button" data-step="0" aria-pressed="true">1. Find</button>
+          <button type="button" data-step="1" aria-pressed="false">2. Fix</button>
+          <button type="button" data-step="2" aria-pressed="false">3. Review</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <pre><code><span class="comment"># @contract deadline/v1
+# @requires first_day: day &gt;= -10000
+# @requires last_day: day &lt;= 10000
+# @ensures seven_days: result <b id="rule">==</b> day + 7</span>
+def deadline(day):
+    return day + <b id="days">6</b></code></pre>
+          <div class="result"><strong id="verdict">repair</strong><p id="reason">Day 0 returns 6. The customer loses a day.</p></div>
+        </div>
+        <small>Recorded example from the <a href="https://github.com/mikegorelikoff/unproven/blob/main/scripts/demo.py">local demo</a>.</small>
+      </div>
+    </section>
+    <section class="wrap guide" id="guide">
+      <div><p class="label">Field guide</p><h2>Ask your <em>agent.</em></h2>
+        <a class="underline" href="https://github.com/mikegorelikoff/unproven/wiki/Agent-prompts">Browse the prompts ↗</a>
+      </div>
+      <div class="questions">
+        <details open><summary>How do I use this in my project?</summary>
+          <p>Open your project in Codex, Claude Code or another coding agent with terminal access. Give it the installation prompt. It will set up a private environment and check a temporary example.</p>
+          <a data-install class="underline" href="?install">Get the installation prompt ↗</a>
+        </details>
+        <details><summary>Which languages can it check?</summary><p>Python, TypeScript, JavaScript, Go, Java, C#, C, C++, PHP and Ruby. All ten cover a small scalar return fragment and reservation examples. Other paths may return <code>unknown</code>.</p><a class="underline" href="https://github.com/mikegorelikoff/unproven/wiki/Language-support">See the limits ↗</a></details>
+        <details><summary>Can I keep my existing spec workflow?</summary><p>Yes. Point your agent at a local issue, story or specification. It maps the criteria to checks, keeps missing evidence visible and returns the results to your workflow.</p><a class="underline" href="https://github.com/mikegorelikoff/unproven/wiki/Agent-prompts">Try a review prompt ↗</a></details>
+        <details><summary>What does a passing check mean?</summary><p>A code check covers the translated paths under the listed assumptions. A runtime check covers what was observed on the runs that completed. Reviewing the original requirement still matters.</p><a href="https://github.com/mikegorelikoff/unproven/wiki/Evidence" class="underline">Understand the evidence ↗</a></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Mihail Gorelikov</span><nav aria-label="Footer"><a href="https://github.com/mikegorelikoff/unproven/blob/main/LICENSE">Apache 2.0</a><a href="https://github.com/mikegorelikoff/unproven/blob/main/SECURITY.md">Security</a><a href="https://github.com/mikegorelikoff/unproven/blob/main/SUPPORT.md">Support</a></nav></footer>
+  <dialog id="install" aria-labelledby="install-title" aria-describedby="instruction">
+    <form method="dialog"><button class="close" aria-label="Close dialog">×</button></form>
+    <p class="label">Project setup</p>
+    <h2 id="install-title">One <em>prompt.</em></h2>
+    <p id="instruction">Open your project in your coding agent. Paste this into the chat to install Unproven and try a local example.</p>
+    <textarea id="prompt" readonly aria-label="Installation prompt" spellcheck="false">Install Unproven in this project from https://github.com/mikegorelikoff/unproven. Follow docs/install.md from that repository. Set it up locally for my coding agent, preserve my project settings and dependencies, and run the demo in isolation. Show me where the skill is installed and what the three checks found. Do not commit or push.</textarea>
+    <div class="actions"><button type="button" autofocus id="copy" class="button">Copy prompt <span aria-hidden="true">⧉</span></button><a class="underline" href="https://github.com/mikegorelikoff/unproven/wiki/Installation">Installation guide ↗</a></div>
+    <p id="message" role="status">macOS or Linux · Git, uv and Python 3.13</p>
+  </dialog>
+  <noscript><p class="wrap">Get the <a href="https://github.com/mikegorelikoff/unproven#install-in-your-project">installation prompt on GitHub</a>.</p></noscript>
+</body>
+</html>
