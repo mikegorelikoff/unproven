@@ -1,0 +1,327 @@
+.agents/skills/unproven
+  s_433c1dc893e3fe::t_a4e86301d4a3af 1
+.claude/skills/unproven
+  s_433c1dc893e3fe::t_1be9fd1e6146a4 1
+.github/ISSUE_TEMPLATE/bug_report.yml
+  s_433c1dc893e3fe::t_7a1c4163470372 1-28
+.github/ISSUE_TEMPLATE/idea.yml
+  s_433c1dc893e3fe::t_100641d869c1c7 1-16
+.github/PULL_REQUEST_TEMPLATE.md
+  s_433c1dc893e3fe::t_8379b252ad8d5a 1-11
+.github/workflows/checks.yml
+  s_433c1dc893e3fe::t_6b5cd58f94a01a 1-32
+.gitignore
+  s_433c1dc893e3fe::t_a0f87bf182a32e 1-12
+AGENTS.md
+  s_433c1dc893e3fe::t_f029682ea3a182 1-9
+CONTRIBUTING.md
+  s_433c1dc893e3fe::t_c4641ea0177ec6 1-43
+Dockerfile.qualification
+  s_433c1dc893e3fe::t_f25a27bab6c12b 1-32
+Dockerfile.qualification.dockerignore
+  s_433c1dc893e3fe::t_9a0806246932ac 1-34
+README.md
+  s_433c1dc893e3fe::t_ad8330ef5454ba 1-96
+compose.qualification.yaml
+  s_433c1dc893e3fe::t_1a9806a4e45b95 1-16
+docs/agents.md
+  s_433c1dc893e3fe::t_449ee60c633179 1-76
+docs/assets/unproven.svg
+  s_433c1dc893e3fe::t_54c7bb0e33fa02 1-53
+docs/verification.md
+  s_433c1dc893e3fe::t_d070197361a181 1-86
+examples/acceptance/dependencies.json
+  s_433c1dc893e3fe::t_894043fd40c5e7 1-11
+examples/acceptance/plan.json
+  s_433c1dc893e3fe::t_22305416d2e6e4 1-72
+examples/acceptance/requirements.json
+  s_433c1dc893e3fe::t_adbcd5e50f0544 1-34
+examples/acceptance/reserve.py
+  s_433c1dc893e3fe::t_95bd7032bad5a1 1-79
+examples/acceptance/reserve.ts
+  s_433c1dc893e3fe::t_c7f1cf6ed7208b 1-81
+examples/change/dependencies.json
+  s_433c1dc893e3fe::t_7fccee64686529 1-11
+examples/change/plan.json
+  s_433c1dc893e3fe::t_7714bd0fcd2d8b 1-32
+examples/change/requirements.json
+  s_433c1dc893e3fe::t_9ccf0970777e5b 1-34
+examples/change/reserve.py
+  s_433c1dc893e3fe::t_2214804decd28c 1-83
+examples/outbox/reserve.py
+  s_433c1dc893e3fe::t_ce3675cd583026 1-13
+examples/payment/payment.go
+  s_433c1dc893e3fe::t_30bdba034aacce 1-108
+examples/reserve/graph.json
+  s_433c1dc893e3fe::t_d28747292a05e3 1-889
+examples/reserve/requirements.json
+  s_433c1dc893e3fe::t_d883ca39c92c1e 1-34
+examples/reserve/reserve.c
+  s_433c1dc893e3fe::t_60cbde3907fca8 1-83
+examples/reserve/reserve.cpp
+  s_433c1dc893e3fe::t_24769d80b7b796 1-65
+examples/reserve/reserve.cs
+  s_433c1dc893e3fe::t_15ee86ee8691d5 1-140
+examples/reserve/reserve.go
+  s_433c1dc893e3fe::t_29ecd02dd95f4b 1-141
+examples/reserve/reserve.java
+  s_433c1dc893e3fe::t_52834a81bc8985 1-229
+examples/reserve/reserve.js
+  s_433c1dc893e3fe::t_caf5af160ec3bc 1-95
+examples/reserve/reserve.php
+  s_433c1dc893e3fe::t_f3597f38729b7b 1-106
+examples/reserve/reserve.py
+  s_433c1dc893e3fe::t_4e7ea3b550f965 1-79
+examples/reserve/reserve.rb
+  s_433c1dc893e3fe::t_67cfd14e177947 1-97
+examples/reserve/reserve.ts
+  s_433c1dc893e3fe::t_6f6f1a3aa1a617 1-81
+examples/sdd/calendar/calendar_days.py
+  s_433c1dc893e3fe::t_b5f1d9969217eb 1-6
+examples/sdd/calendar/story.md
+  s_433c1dc893e3fe::t_5658eb87d4cea8 1-3
+examples/sdd/calendar/task.json
+  s_433c1dc893e3fe::t_44c6771acd54a1 1-13
+examples/sdd/calendar/tests/test_calendar_days.py
+  s_433c1dc893e3fe::t_08dd5d088cfa7a 1-18
+examples/sdd/payment.json
+  s_433c1dc893e3fe::t_b9c47a5b9c2371 1-13
+examples/sdd/story.md
+  s_433c1dc893e3fe::t_db10d532af1c15 1-3
+examples/sdd/task.json
+  s_433c1dc893e3fe::t_3fe977ee3a3e0e 1-13
+examples/study/plan.json
+  s_433c1dc893e3fe::t_fcbc316a8df446 1-34
+integration/test_contracts_sdd.py
+  s_433c1dc893e3fe::t_518c3519968e7c 1-178
+pyproject.toml
+  s_433c1dc893e3fe::t_31655149c1e43a 1-39
+scripts/demo.py
+  s_433c1dc893e3fe::t_d63f872d005df6 1-54
+scripts/qualification-tools/go
+  s_433c1dc893e3fe::t_1618bd467d56e2 1-5
+scripts/qualification-tools/mode
+  s_433c1dc893e3fe::t_fa307e85efd0ce 1
+scripts/qualify-docker
+  s_433c1dc893e3fe::t_68c410228a7a2a 1-27
+scripts/unproven-sdd
+  s_433c1dc893e3fe::t_890deb2da91f91 1
+skills/unproven/SKILL.md
+  s_433c1dc893e3fe::t_4fe4442192f33a 1-58
+skills/unproven/agents/openai.yaml
+  s_433c1dc893e3fe::t_cf034c16b7f916 1-4
+skills/unproven/scripts/sdd.py
+  s_433c1dc893e3fe::t_3fef8791975841 1-240
+src/contracts/__main__.py
+  s_433c1dc893e3fe::t_38654c2a055fbd 1-3
+src/contracts/accept.py
+  s_433c1dc893e3fe::t_feff3c540d1937 1-139
+src/contracts/accept_checks.py
+  s_433c1dc893e3fe::t_660570987ecf54 1-233
+src/contracts/accept_plan.py
+  s_433c1dc893e3fe::t_00cad51aa99872 1-142
+src/contracts/boundary_dynamic.py
+  s_433c1dc893e3fe::t_33fbe9de9b3aad 1-12
+src/contracts/boundary_managed.py
+  s_433c1dc893e3fe::t_d325bfe1a4e479 1-11
+src/contracts/boundary_native.py
+  s_433c1dc893e3fe::t_1f28625d8fbdfd 1-13
+src/contracts/cancel.py
+  s_433c1dc893e3fe::t_01fb783859784f 1-110
+src/contracts/cancel_checks.py
+  s_433c1dc893e3fe::t_41d9cf66720160 1-96
+src/contracts/cancel_worker.py
+  s_433c1dc893e3fe::t_3c2220dc4bb0a9 1-75
+src/contracts/checkpoints.py
+  s_433c1dc893e3fe::t_e1a397b822f362 1-80
+src/contracts/cli.py
+  s_433c1dc893e3fe::t_06c6aecfc160aa 1-266
+src/contracts/code_ir.py
+  s_433c1dc893e3fe::t_87efeb7408e14e 1-308
+src/contracts/compare.py
+  s_433c1dc893e3fe::t_836c18b522c7cd 1-203
+src/contracts/corpus.py
+  s_433c1dc893e3fe::t_15e49653383a20 1-174
+src/contracts/decision.py
+  s_433c1dc893e3fe::t_49f77b6b3a171d 1-200
+src/contracts/evidence.py
+  s_433c1dc893e3fe::t_9fc6ce9db5f122 1-87
+src/contracts/expand.py
+  s_433c1dc893e3fe::t_e8c3535487e04a 1-360
+src/contracts/graph.py
+  s_433c1dc893e3fe::t_df46d41a6f4564 1-208
+src/contracts/graph_assumptions.py
+  s_433c1dc893e3fe::t_2399936d2ef4f5 1-153
+src/contracts/graph_input.py
+  s_433c1dc893e3fe::t_207a2df9cb7e34 1-141
+src/contracts/graph_rules.py
+  s_433c1dc893e3fe::t_9153b722ef79da 1-141
+src/contracts/impact.py
+  s_433c1dc893e3fe::t_73101d602adbcf 1-282
+src/contracts/impact_graph.py
+  s_433c1dc893e3fe::t_400875a1f54197 1-117
+src/contracts/impact_runs.py
+  s_433c1dc893e3fe::t_9eb52c608ca7f1 1-145
+src/contracts/model_replay.py
+  s_433c1dc893e3fe::t_de8b143e60a957 1-133
+src/contracts/native_wire.h
+  s_433c1dc893e3fe::t_92efa858eaf278 1-179
+src/contracts/outbox.py
+  s_433c1dc893e3fe::t_ffb556ee88ad72 1-151
+src/contracts/outbox_checks.py
+  s_433c1dc893e3fe::t_159b105393a4d9 1-110
+src/contracts/outbox_db.py
+  s_433c1dc893e3fe::t_cd67c60ef72293 1-53
+src/contracts/outbox_model.py
+  s_433c1dc893e3fe::t_ccc5046cf98cc4 1-114
+src/contracts/outbox_worker.py
+  s_433c1dc893e3fe::t_b8a4334cbdf04a 1-81
+src/contracts/predicate.py
+  s_433c1dc893e3fe::t_6bd60e01f3fa4b 1-207
+src/contracts/probe.py
+  s_433c1dc893e3fe::t_c7e381cc0906a8 1-119
+src/contracts/profile.py
+  s_433c1dc893e3fe::t_cd03ad03046909 1-67
+src/contracts/protocol.py
+  s_433c1dc893e3fe::t_2c5b7d1f1066a5 1-132
+src/contracts/qualification_checks.py
+  s_433c1dc893e3fe::t_21578fefd3a707 1-110
+src/contracts/qualify.py
+  s_433c1dc893e3fe::t_3790c27d7457c9 1-479
+src/contracts/race.py
+  s_433c1dc893e3fe::t_c22baa9274795a 1-112
+src/contracts/race_checks.py
+  s_433c1dc893e3fe::t_4590674991de49 1-200
+src/contracts/race_worker.py
+  s_433c1dc893e3fe::t_9049dcd783ae46 1-122
+src/contracts/reserve.py
+  s_433c1dc893e3fe::t_9a93bcd02561c5 1-215
+src/contracts/runners.py
+  s_433c1dc893e3fe::t_31d13c59cf5631 1-107
+src/contracts/runtime.py
+  s_433c1dc893e3fe::t_f1a743f93be3d7 1-204
+src/contracts/samples.py
+  s_433c1dc893e3fe::t_053db41f09baa0 1-122
+src/contracts/source.py
+  s_433c1dc893e3fe::t_c5e2a97d98f80d 1-390
+src/contracts/specs/story-acceptance.md
+  s_433c1dc893e3fe::t_00e0c6a609a382 1-3
+src/contracts/specs/story-assumptions.md
+  s_433c1dc893e3fe::t_4637be3640ecdc 1-3
+src/contracts/specs/story-cancel.md
+  s_433c1dc893e3fe::t_b98ffe8876eb58 1-7
+src/contracts/specs/story-change.md
+  s_433c1dc893e3fe::t_9afa2d004b0300 1-3
+src/contracts/specs/story-decision.md
+  s_433c1dc893e3fe::t_7ebaa65b4bc777 1-3
+src/contracts/specs/story-graph.md
+  s_433c1dc893e3fe::t_fdd9c9a27461db 1-3
+src/contracts/specs/story-intent.md
+  s_433c1dc893e3fe::t_a797b9a7b6c2ed 1-3
+src/contracts/specs/story-model-replay.md
+  s_433c1dc893e3fe::t_3159eb62a6dc9e 1-3
+src/contracts/specs/story-outbox.md
+  s_433c1dc893e3fe::t_e1c9c4d2dab2fb 1-3
+src/contracts/specs/story-pair.md
+  s_433c1dc893e3fe::t_3abe11176fa26a 1-3
+src/contracts/specs/story-payment.md
+  s_433c1dc893e3fe::t_b310c3d27aae66 1-5
+src/contracts/specs/story-race.md
+  s_433c1dc893e3fe::t_2cf8acc9f9b113 1-7
+src/contracts/sqlite_runs.py
+  s_433c1dc893e3fe::t_732c49228df3eb 1-32
+src/contracts/study.py
+  s_433c1dc893e3fe::t_ae736f43356765 1-201
+src/contracts/study_worker.py
+  s_433c1dc893e3fe::t_ecf6cb26b17f4d 1-24
+tests/adapter_matrix.py
+  s_433c1dc893e3fe::t_483da4c33d8bc6 1-94
+tests/assumptions_matrix.py
+  s_433c1dc893e3fe::t_06898d8e8efe1e 1-147
+tests/cancel_matrix.py
+  s_433c1dc893e3fe::t_5da8e526d29db4 1-166
+tests/code_matrix.py
+  s_433c1dc893e3fe::t_e59679164da7a7 1-181
+tests/decision_matrix.py
+  s_433c1dc893e3fe::t_6039eadc7704c9 1-126
+tests/graph_matrix.py
+  s_433c1dc893e3fe::t_8dbbd358ec2de3 1-159
+tests/impact_matrix.py
+  s_433c1dc893e3fe::t_70e9a379d6106e 1-174
+tests/model_replay_matrix.py
+  s_433c1dc893e3fe::t_8a190db5c01ca5 1-97
+tests/outbox_matrix.py
+  s_433c1dc893e3fe::t_cad6baddf230b4 1-168
+tests/qualify_docker.py
+  s_433c1dc893e3fe::t_51ba0164591f91 1-118
+tests/race_matrix.py
+  s_433c1dc893e3fe::t_f9771c2b6c5c9e 1-159
+tests/study_matrix.py
+  s_433c1dc893e3fe::t_cd745a616491e3 1-89
+tests/test_accept.py
+  s_433c1dc893e3fe::t_50331e8caddb73 1-390
+tests/test_adapter_matrix.py
+  s_433c1dc893e3fe::t_d89ecc0332adeb 1-98
+tests/test_cancel.py
+  s_433c1dc893e3fe::t_af5e1efe5a823e 1-267
+tests/test_code_ir.py
+  s_433c1dc893e3fe::t_9fea5c332925fa 1-254
+tests/test_compare.py
+  s_433c1dc893e3fe::t_aa2b0d043bec78 1-260
+tests/test_decision.py
+  s_433c1dc893e3fe::t_6b8acfd1b9580c 1-122
+tests/test_docker_qualification.py
+  s_433c1dc893e3fe::t_6bf2fea67a14cf 1-133
+tests/test_dynamic.py
+  s_433c1dc893e3fe::t_4811b31216fd85 1-311
+tests/test_expand.py
+  s_433c1dc893e3fe::t_af3cbc75646a68 1-299
+tests/test_graph.py
+  s_433c1dc893e3fe::t_68076482252951 1-340
+tests/test_graph_assumptions.py
+  s_433c1dc893e3fe::t_3c654cd9ce5622 1-266
+tests/test_impact.py
+  s_433c1dc893e3fe::t_abfbab0fd77cde 1-430
+tests/test_managed.py
+  s_433c1dc893e3fe::t_7dc278c2e487ee 1-333
+tests/test_model_replay.py
+  s_433c1dc893e3fe::t_2d76b45395b647 1-129
+tests/test_native.py
+  s_433c1dc893e3fe::t_9cbdb0fb9fe7ec 1-265
+tests/test_outbox.py
+  s_433c1dc893e3fe::t_e98e4052154884 1-256
+tests/test_payment.py
+  s_433c1dc893e3fe::t_a956269c71fecd 1-180
+tests/test_probe.py
+  s_433c1dc893e3fe::t_2eac91617a4452 1-289
+tests/test_qualify.py
+  s_433c1dc893e3fe::t_a695408c2e9c12 1-278
+tests/test_race.py
+  s_433c1dc893e3fe::t_28cc4655be6c3d 1-264
+tests/test_repair_workflow.py
+  s_433c1dc893e3fe::t_a83510bb72831a 1-75
+tests/test_runtime.py
+  s_433c1dc893e3fe::t_bbb26bbcd95b56 1-313
+tests/test_source.py
+  s_433c1dc893e3fe::t_3f5399c0c1f378 1-219
+tests/test_study.py
+  s_433c1dc893e3fe::t_f5aa9b5f3da398 1-125
+uv.lock
+  s_433c1dc893e3fe::t_735470ef1a2d0b 1-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f542c46582f618cf03aa82c381b8df482db00c6",
+  "prompts": {},
+  "sessions": {
+    "s_433c1dc893e3fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29423-321c-7b03-8371-f534bf069793",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mihail Gorelikov <215685653+mikegorelikoff@users.noreply.github.com>"
+    }
+  }
+}
